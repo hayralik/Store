@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import './LoginForm.css';
 
 export default function LoginForm({ onLoginSuccess }) {
   const [email, setEmail] = useState('');

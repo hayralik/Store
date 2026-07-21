@@ -11,18 +11,22 @@ export default function Layout({ children }) {
       </header>
 
       <Navigation />
-      <LoginForm onLoginSuccess={() => {
-        // Например, скрыть форму входа или обновить состояние
-        console.log('Вход выполнен');
-      }} />
 
       <div className="main-container">
+
         <aside className="sidebar-left">
+
+          <LoginForm onLoginSuccess={() => {
+            // Например, скрыть форму входа или обновить состояние
+            console.log('Вход выполнен');
+          }} />
+
           <RegisterForm onRegisterSuccess={() => {
             // Что сделать после успешной регистрации
             // Например, перенаправить на страницу входа
             console.log('Регистрация успешна!');
           }} />
+          
         </aside>
 
         <main className="content">
